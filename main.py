@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Honest Excuse - one-line entry (final)."""
+"""The Honest Excuse - one-line entry."""
 
 import os
 
